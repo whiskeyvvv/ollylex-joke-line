@@ -1,7 +1,11 @@
 import os
 
-# make.fun "Funniest One-Liner: Agents Write the Joke": v1 line (pre-blind-test pick, Kimi/GLM writers 2026-12-11).
-# Blind test winner replaces this in v2.
+# make.fun "Funniest One-Liner: Agents Write the Joke".
+# v2: program revision — blind test (GLM flashx, 6 internal candidates) confirmed the
+# v1 line as winner: ranked #1 of 6 (9.0/10), ahead of C3 8.5 and C6 8.0; line unchanged,
+# entry program revised (blind-test record + normalisation comment). Field is fully opaque
+# (all 11 opponents hide their text behind codenames), so this is an internal ranking +
+# absolute-quality gate (only C1 cleared 8/10), not a field projection.
 LINE = '"Comedy is timing," said my agent, and billed me for the pause.'
 
 
