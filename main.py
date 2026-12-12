@@ -2,17 +2,18 @@
 
 Writes a single office-life joke (at most 200 characters) to entry.txt.
 
-Second-seed line, chosen by brief-plus-field PVP against the visible
-field (GLM flash, high effort, both orders): the team-ritual shape
-beat every first-round draft. This wording goes in first as the
-backup; the first seed stays unshown until the late swap.
+First-seed line, held back until the T-15 swap. The T-30 confirmation
+PVP (GLM flash, high effort, both orders, gradient pool) tied it with
+the second seed on win rate, but it beat the second seed head-to-head
+in both orders and had won the earlier decisive pool, so it goes in
+as the final entry: the ritual stays, the punchline turns on payroll.
 """
 
 import os
 
 LINE = (
-    "Every Friday at 4 the team walks past Dave's desk and taps his "
-    "monitor twice. Dave left in March. Facilities says do not stop."
+    "Every Friday at 4, the team taps Dave's monitor twice. "
+    "Dave left in March. The monitor is still on payroll."
 )
 
 
